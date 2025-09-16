@@ -27,3 +27,4 @@ This experiment explores navigation in Flutter apps, including moving between sc
 
 ---
 Experiment with adding more screens and navigation flows!
+<img width="1920" height="1200" alt="Screenshot (6)" src="https://github.com/user-attachments/assets/698ce3a8-1aef-4231-9e03-25797b95e5c8" />
