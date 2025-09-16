@@ -27,3 +27,4 @@ This experiment demonstrates state management in Flutter using Provider and Chan
 
 ---
 Try adding more stateful features to practice advanced state management!
+<img width="1920" height="1200" alt="Screenshot (7)" src="https://github.com/user-attachments/assets/512b236c-bdf6-4f7f-a0fe-19a68d5739c2" />
