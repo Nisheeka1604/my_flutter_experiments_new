@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'experiment1.dart';
-import 'experiment2.dart';
-import 'experiment3.dart';
-import 'experiment4.dart' as exp4;
-import 'experiment5.dart' as exp5;
+import 'dart_basics_experiment1.dart';
+import 'widgets_layouts_experiment.dart';
+import 'rsesponsive_layout_experiment.dart';
+import 'navigation_experiment.dart' as exp4;
+import 'state_management_experiment.dart' as exp5;
 
 void main() {
   runApp(const MyApp());
@@ -59,13 +59,15 @@ class ExperimentHome extends StatelessWidget {
             context,
             title: 'Experiment 4',
             description: 'Navigation Demo',
-            onTap: () => _navigateToExperiment(context, const exp4.NavigationApp()),
+            onTap: () =>
+                _navigateToExperiment(context, const exp4.NavigationApp()),
           ),
           _buildExperimentCard(
             context,
             title: 'Experiment 5',
             description: 'Advanced Features',
-            onTap: () => _navigateToExperiment(context, const exp5.StateManagementApp()),
+            onTap: () =>
+                _navigateToExperiment(context, const exp5.StateManagementApp()),
           ),
         ],
       ),
@@ -104,7 +106,8 @@ class ExperimentHome extends StatelessWidget {
   void _navigateToExperiment(BuildContext context, Widget experiment) {
     // For experiments that have their own main function, we'll just show them directly
     // without wrapping in a Scaffold
-    if (experiment is exp4.NavigationApp || experiment is exp5.StateManagementApp) {
+    if (experiment is exp4.NavigationApp ||
+        experiment is exp5.StateManagementApp) {
       Navigator.of(context).push(
         MaterialPageRoute(builder: (context) => experiment),
       );

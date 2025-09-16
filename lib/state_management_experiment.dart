@@ -30,7 +30,7 @@ class StateManagementApp extends StatelessWidget {
 // 1. Stateless Widget Example
 class GreetingWidget extends StatelessWidget {
   final String name;
-  
+
   const GreetingWidget({
     super.key,
     required this.name,
@@ -94,14 +94,14 @@ class _CounterWidgetState extends State<CounterWidget> {
 // 3. Provider Model
 class CounterProvider extends ChangeNotifier {
   int _count = 0;
-  
+
   int get count => _count;
-  
+
   void increment() {
     _count++;
     notifyListeners();
   }
-  
+
   void reset() {
     _count = 0;
     notifyListeners();
@@ -132,7 +132,8 @@ class ProviderCounter extends StatelessWidget {
                   children: [
                     Text(
                       'Count: ${counter.count}',
-                      style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+                      style: const TextStyle(
+                          fontSize: 24, fontWeight: FontWeight.bold),
                     ),
                     const SizedBox(height: 10),
                     Row(
@@ -183,24 +184,26 @@ class StateManagementHome extends StatelessWidget {
                   children: [
                     Text(
                       '1. Stateless Widget',
-                      style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+                      style:
+                          TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
                     ),
                     SizedBox(height: 10),
                     GreetingWidget(name: 'Flutter Developer'),
                     SizedBox(height: 5),
-                    Text('This is a simple stateless widget that displays a greeting.'),
+                    Text(
+                        'This is a simple stateless widget that displays a greeting.'),
                   ],
                 ),
               ),
             ),
-            
+
             const SizedBox(height: 20),
-            
+
             // 2. Stateful Widget with setState
             const CounterWidget(),
-            
+
             const SizedBox(height: 20),
-            
+
             // 3. Provider State Management
             const Text(
               '3. Provider State Management',
@@ -208,9 +211,9 @@ class StateManagementHome extends StatelessWidget {
             ),
             const SizedBox(height: 10),
             const ProviderCounter(),
-            
+
             const SizedBox(height: 20),
-            
+
             // 4. Accessing Provider from another widget
             Card(
               child: Padding(
@@ -219,7 +222,8 @@ class StateManagementHome extends StatelessWidget {
                   children: [
                     const Text(
                       '4. Accessing Provider from another widget',
-                      style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+                      style:
+                          TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
                     ),
                     const SizedBox(height: 10),
                     Consumer<CounterProvider>(

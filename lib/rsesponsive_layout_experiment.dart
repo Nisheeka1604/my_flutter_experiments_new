@@ -13,14 +13,15 @@ class Experiment3 extends StatelessWidget {
     // Define responsive layout parameters
     final int crossAxisCount;
     final double aspectRatio;
-    
+
     if (isMobile) {
       crossAxisCount = 1;
       aspectRatio = 1.5;
     } else if (isTablet) {
       crossAxisCount = 2;
       aspectRatio = 1.2;
-    } else { // isDesktop
+    } else {
+      // isDesktop
       crossAxisCount = 3;
       aspectRatio = 1.0;
     }
@@ -50,7 +51,8 @@ class Experiment3 extends StatelessWidget {
                     const SizedBox(height: 8),
                     Text('Width: ${screenSize.width.toStringAsFixed(1)}'),
                     Text('Height: ${screenSize.height.toStringAsFixed(1)}'),
-                    Text('Aspect Ratio: ${screenSize.aspectRatio.toStringAsFixed(2)}'),
+                    Text(
+                        'Aspect Ratio: ${screenSize.aspectRatio.toStringAsFixed(2)}'),
                     const SizedBox(height: 8),
                     Text(
                       'Device Type: ${isMobile ? 'Mobile' : (isTablet ? 'Tablet' : 'Desktop')}',
@@ -139,9 +141,11 @@ class Experiment3 extends StatelessWidget {
   Widget _buildVerticalLayout() {
     return Column(
       children: [
-        _buildInfoCard('Mobile Layout', 'This is optimized for small screens.', Icons.phone_android),
+        _buildInfoCard('Mobile Layout', 'This is optimized for small screens.',
+            Icons.phone_android),
         const SizedBox(height: 8),
-        _buildInfoCard('Portrait Mode', 'Content stacks vertically.', Icons.screen_rotation),
+        _buildInfoCard('Portrait Mode', 'Content stacks vertically.',
+            Icons.screen_rotation),
       ],
     );
   }
@@ -150,11 +154,13 @@ class Experiment3 extends StatelessWidget {
     return Row(
       children: [
         Expanded(
-          child: _buildInfoCard('Wide Screen', 'This is optimized for larger screens.', Icons.laptop),
+          child: _buildInfoCard('Wide Screen',
+              'This is optimized for larger screens.', Icons.laptop),
         ),
         SizedBox(width: padding),
         Expanded(
-          child: _buildInfoCard('Landscape Mode', 'Content displays side by side.', Icons.screen_rotation),
+          child: _buildInfoCard('Landscape Mode',
+              'Content displays side by side.', Icons.screen_rotation),
         ),
       ],
     );
@@ -173,7 +179,8 @@ class Experiment3 extends StatelessWidget {
                 const SizedBox(width: 8),
                 Text(
                   title,
-                  style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+                  style: const TextStyle(
+                      fontWeight: FontWeight.bold, fontSize: 16),
                 ),
               ],
             ),
