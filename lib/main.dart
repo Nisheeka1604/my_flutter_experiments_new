@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'dart_basics_experiment1.dart';
 import 'widgets_layouts_experiment.dart';
-import 'rsesponsive_layout_experiment.dart';
+import 'responsive_layout_experiment.dart';
 import 'navigation_experiment.dart' as exp4;
 import 'state_management_experiment.dart' as exp5;
 
